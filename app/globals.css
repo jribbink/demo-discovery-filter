@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: white;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.subtitle code {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.feature-card,
+.wallet-section,
+.info-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card h2,
+.wallet-section h2,
+.info-card h3 {
+  margin-bottom: 1rem;
+  color: #667eea;
+}
+
+.feature-card p,
+.info-card p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.code-block {
+  background: #2d3748;
+  color: #e2e8f0;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.code-block pre {
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+code {
+  background: #f7fafc;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9em;
+  color: #e53e3e;
+}
+
+.connect-wrapper {
+  margin: 1.5rem 0;
+}
+
+.user-info {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f0fff4;
+  border-radius: 8px;
+  border-left: 4px solid #48bb78;
+}
+
+.address {
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+  color: #2d3748;
+  margin-top: 0.5rem;
+}
+
+.info {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #ebf4ff;
+  border-radius: 8px;
+  border-left: 4px solid #4299e1;
+  line-height: 1.6;
+}
+
+.info-card ul {
+  list-style: none;
+  margin: 1rem 0;
+}
+
+.info-card li {
+  padding: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.note {
+  background: #fef5e7;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #f59e0b;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.info-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #ebf4ff;
+  border-radius: 8px;
+  border-left: 4px solid #4299e1;
+}
+
+.info-box ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.info-box li {
+  padding: 0.25rem 0;
+}
+
+.wallet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.wallet-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #f7fafc;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.wallet-item:hover {
+  border-color: #cbd5e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.wallet-item code {
+  background: #2d3748;
+  color: #e2e8f0;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.wallet-label {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.wallet-item.excluded {
+  background: #fff5f5;
+  border-color: #fc8181;
+}
+
+.wallet-item.excluded .wallet-label {
+  color: #c53030;
+  font-weight: 500;
+}
+
+.wallet-item.included {
+  background: #f0fff4;
+  border-color: #48bb78;
+}
+
+.wallet-item.included .wallet-label {
+  color: #2f855a;
+  font-weight: 500;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  color: white;
+  opacity: 0.9;
+}
+
+.footer a {
+  color: white;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .feature-card,
+  .wallet-section,
+  .info-card {
+    padding: 1.5rem;
+  }
+}
+
