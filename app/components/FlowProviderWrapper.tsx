@@ -23,7 +23,6 @@ export default function FlowProviderWrapper({
         // Include opt-in wallets like Dapper and Ledger
         discoveryAuthnInclude: ["dapper-wallet", "ledger"],
       }}
-      darkMode={false}
     >
       {children}
     </FlowProvider>
